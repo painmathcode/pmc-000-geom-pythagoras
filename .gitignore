@@ -1,0 +1,20 @@
+# Build directories
+build/
+build-*/
+out/
+
+# Compiled artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+
+# IDE / editor swap & metadata files
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/
+.idea/

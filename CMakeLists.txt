@@ -41,3 +41,23 @@ target_link_libraries(pythagoras_app
 		pythagoras_lib
 )
 
+# 9. Enable CTest support for the project
+enable_testing()
+
+# 10. Build the unit test executable from tests/test_main.cpp
+add_executable(pythagoras_test
+	tests/test_main.cpp
+)
+
+# 11. Link the reusable geometry library to the test executable
+target_link_libraries(pythagoras_test
+	PRIVATE
+		pythagoras_lib
+)
+
+# 12. Register the test target with CTest
+add_test(
+	NAME PythagorasUnitTests
+	COMMAND pythagoras_test
+)
+
